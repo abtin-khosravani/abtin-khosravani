@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="50" viewBox="0 0 720 50" role="img" aria-label="Hello, world! I'm ABN. Exploring AI and Machine Learning. Building with Python.">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <clipPath id="c0"><rect x="195.0" y="0" height="50" width="0"><animate attributeName="width" values="0;15;30;45;60;75;90;105;120;135;150;165;180;195;210;225;240;255;270;285;300;315;330;0;0" keyTimes="0.0000;0.0068;0.0136;0.0205;0.0273;0.0341;0.0409;0.0477;0.0545;0.0614;0.0682;0.0750;0.0818;0.0886;0.0955;0.1023;0.1091;0.1159;0.1227;0.1295;0.1364;0.1432;0.1500;0.2933;1.0000" dur="12.0s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath><clipPath id="c1"><rect x="120.0" y="0" height="50" width="0"><animate attributeName="width" values="0;15;30;45;60;75;90;105;120;135;150;165;180;195;210;225;240;255;270;285;300;315;330;345;360;375;390;405;420;435;450;465;480;0;0" keyTimes="0.0000;0.3380;0.3427;0.3474;0.3521;0.3568;0.3615;0.3661;0.3708;0.3755;0.3802;0.3849;0.3896;0.3943;0.3990;0.4036;0.4083;0.4130;0.4177;0.4224;0.4271;0.4318;0.4365;0.4411;0.4458;0.4505;0.4552;0.4599;0.4646;0.4693;0.4740;0.4786;0.4833;0.6267;1.0000" dur="12.0s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath><clipPath id="c2"><rect x="202.5" y="0" height="50" width="0"><animate attributeName="width" values="0;15;30;45;60;75;90;105;120;135;150;165;180;195;210;225;240;255;270;285;300;315;0;0" keyTimes="0.0000;0.6738;0.6810;0.6881;0.6952;0.7024;0.7095;0.7167;0.7238;0.7310;0.7381;0.7452;0.7524;0.7595;0.7667;0.7738;0.7810;0.7881;0.7952;0.8024;0.8095;0.8167;0.9600;1.0000" dur="12.0s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="24" font-weight="600" fill="url(#t)">
+    <text x="195.0" y="33" textLength="330" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Hello, world! I'm ABN.</text><text x="120.0" y="33" textLength="480" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">Exploring AI &amp; Machine Learning.</text><text x="202.5" y="33" textLength="315" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Building with Python.</text>
+  </g>
+</svg>
