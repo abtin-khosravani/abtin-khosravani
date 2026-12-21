@@ -54,6 +54,38 @@ I'm an aspiring software developer based in Toronto, focused on **artificial int
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
 
+## 🔐 Featured Project — PassForge
+
+<table align="center">
+  <tr>
+    <td width="680">
+      <h3>PassForge</h3>
+      <b>Python Password Generation Tool</b><br/><br/>
+      PassForge generates batches of passwords using Python's cryptographically secure <code>secrets</code> module, with configurable generation modes and password settings.<br/><br/>
+      <img src="https://img.shields.io/badge/Version-1.2-8B5CF6?style=flat-square&labelColor=0B1030" alt="Version 1.2"/>
+      <img src="https://img.shields.io/badge/Python-3.6%2B-3B82F6?style=flat-square&logo=python&logoColor=white&labelColor=0B1030" alt="Python 3.6+"/>
+      <img src="https://img.shields.io/badge/Source-Private-22D3EE?style=flat-square&labelColor=0B1030" alt="Source code is private"/>
+    </td>
+  </tr>
+</table>
+
+- ⚙️ **Economy, Business and Manual** generation modes
+- 🎛️ **Customizable settings:** number of passwords and length range
+- 🔤 **Character selection:** lowercase, uppercase, numeric and special characters
+- 📊 **Difficulty estimation:** a 1–10 score for every generated password
+
+```python
+# Excerpt from PassForge v1.2 (source lines 1–2 and 110–112)
+# customer_list = chosen characters, lengh_of_password = chosen lengths, nop = number of passwords
+import secrets
+secure_random = secrets.SystemRandom()
+for i in range(nop):
+    password = "".join(secure_random.choices(customer_list,k=lengh_of_password[i]))
+    password_list.append(password)
+```
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
+
 ## 🧠 Programming Interests
 
 <table align="center">
